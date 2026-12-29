@@ -42,7 +42,9 @@ A smooth winter city trip by car and ferry from Denmark, with day plans adapted 
 
 ## Pictures
 
-Colour-composition edits from the trip, without people:
+Colour-composition edits from the trip. Pictures are watermarked @supriyo.
+
+![Supriyo at St Vitus Cathedral](images/supriyo-st-vitus-cathedral.jpg)
 
 ![Prague cathedral and red roofs](images/prague-cathedral-roofs.jpg)
 
