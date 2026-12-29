@@ -36,3 +36,19 @@ A family trip to Prague in December 2026, planned and supported with a personal 
 - Label optional shortcuts as optional, with the simple default first.
 - Plan around the transport mode the human chose for that leg.
 - Absence from email does not mean absence altogether; check the app too.
+
+## Pictures
+
+Colour-composition edits from the trip, without people:
+
+![Prague Castle across the river](images/prague-castle-river.jpg)
+
+![Prague cathedral and red roofs](images/prague-cathedral-roofs.jpg)
+
+![Prague panorama](images/prague-panorama.jpg)
+
+![St Vitus Cathedral](images/st-vitus-cathedral.jpg)
+
+![Prague rooftops](images/prague-rooftops.jpg)
+
+![Cathedral crucifix](images/cathedral-crucifix.jpg)
