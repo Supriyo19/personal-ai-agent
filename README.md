@@ -2,8 +2,6 @@
 
 **How a personal AI agent helps with day-to-day work, trip planning, ledgers, automated tasks and reminders — documented through real projects.**
 
-I'm Supriyo Mondol, a Certified SAFe AI Product Owner / Product Manager at Experian, based in Denmark. I work at the intersection of data, APIs and AI product delivery: turning data into REST APIs and data-driven decisions for clients.
-
 This repository is a practical case study of working with a personal AI agent (Muse). Not a demo with toy prompts — real tasks, real constraints, real follow-through, with the human keeping control of bookings, payments and final decisions.
 
 ## Why this matters for product teams
